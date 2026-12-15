@@ -1,0 +1,20 @@
+name: DailyRewards
+version: '${version}'
+main: dev.dailyrewards.DailyRewardsPlugin
+api-version: '1.21'
+description: Ежедневные награды с серией дней и GUI-меню.
+author: DailyRewards Team
+
+commands:
+  daily:
+    description: Открыть меню ежедневных наград.
+    usage: /daily [reload|reset <игрок>]
+    aliases: [rewards, награды]
+
+permissions:
+  dailyrewards.use:
+    description: Открывать меню и получать награды.
+    default: true
+  dailyrewards.admin:
+    description: Перезагрузка конфига и сброс серии игрока.
+    default: op

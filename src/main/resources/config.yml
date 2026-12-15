@@ -1,0 +1,80 @@
+# DailyRewards: ежедневные награды с серией дней.
+# Тексты пишутся в формате MiniMessage: https://docs.advntr.dev/minimessage/format.html
+
+# Часовой пояс, по которому наступает "новый день".
+timezone: "Europe/Moscow"
+
+# Сбрасывать серию, если игрок пропустил хотя бы один день.
+reset-streak-on-miss: true
+
+# Напоминать при входе на сервер, что награда доступна.
+join-reminder: true
+
+gui:
+  title: "<dark_gray>Ежедневные награды"
+  filler: BLACK_STAINED_GLASS_PANE
+  claimed-material: LIME_DYE
+  locked-material: GRAY_DYE
+
+# Дни цикла (от 1 до 28). После последнего дня цикл начинается заново.
+# items: "МАТЕРИАЛ:количество"
+# commands: выполняются от консоли, %player% заменяется на ник игрока.
+days:
+  1:
+    icon: BREAD
+    name: "<yellow>День 1"
+    lore: ["<gray>Немного еды на старт"]
+    items: ["BREAD:16"]
+    commands: []
+  2:
+    icon: IRON_INGOT
+    name: "<yellow>День 2"
+    lore: ["<gray>Железо для инструментов"]
+    items: ["IRON_INGOT:8"]
+    commands: []
+  3:
+    icon: EXPERIENCE_BOTTLE
+    name: "<yellow>День 3"
+    lore: ["<gray>Опыт для зачарований"]
+    items: ["EXPERIENCE_BOTTLE:16"]
+    commands: []
+  4:
+    icon: GOLDEN_APPLE
+    name: "<yellow>День 4"
+    lore: ["<gray>Золотые яблоки"]
+    items: ["GOLDEN_APPLE:3"]
+    commands: []
+  5:
+    icon: DIAMOND
+    name: "<aqua>День 5"
+    lore: ["<gray>Алмазы"]
+    items: ["DIAMOND:3"]
+    commands: []
+  6:
+    icon: ENDER_PEARL
+    name: "<aqua>День 6"
+    lore: ["<gray>Жемчуг Эндера"]
+    items: ["ENDER_PEARL:8"]
+    commands: []
+  7:
+    icon: NETHER_STAR
+    name: "<light_purple><bold>День 7"
+    lore: ["<gray>Главный приз недели!", "<gray>Пример команды-награды"]
+    items: ["DIAMOND:8", "ENCHANTED_GOLDEN_APPLE:1"]
+    commands: ["say %player% собрал награды 7 дней подряд!"]
+
+messages:
+  prefix: "<gold>[Награды]</gold> "
+  claimed: "<green>Вы получили награду за <yellow>день <day></yellow>! Серия: <yellow><streak></yellow>."
+  already-claimed: "<red>Сегодня вы уже забрали награду. Возвращайтесь завтра!"
+  not-today: "<red>Эта награда пока недоступна."
+  join-reminder: "<yellow>Ваша ежедневная награда ждёт! Введите <gold>/daily</gold>."
+  inventory-full: "<yellow>Инвентарь полон, часть предметов выпала рядом с вами."
+  reloaded: "<green>Конфигурация перезагружена."
+  reset: "<green>Серия игрока <yellow><player></yellow> сброшена."
+  player-not-found: "<red>Игрок не найден."
+  no-permission: "<red>Недостаточно прав."
+  players-only: "<red>Команда только для игроков."
+  lore-available: "<green>▶ Нажмите, чтобы забрать!"
+  lore-claimed: "<dark_green>✔ Получено"
+  lore-locked: "<red>✖ Ещё не доступно"
